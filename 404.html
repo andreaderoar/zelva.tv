@@ -25,8 +25,6 @@
   body { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 36px; padding: 40px 24px; }
   .logo { height: 44px; width: auto; opacity: 0; animation: fadeUp 1s ease 0.2s forwards; }
   .soon { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-style: italic; font-size: clamp(44px, 7vw, 84px); line-height: 1.1; color: #c9a96e; opacity: 0; animation: fadeUp 1s ease 0.45s forwards; }
-  .mail { font-size: 11px; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; color: rgba(232,228,220,0.5); text-decoration: none; transition: color 0.3s ease; opacity: 0; animation: fadeUp 1s ease 0.7s forwards; }
-  .mail:hover { color: #f5f2ec; }
   .grain { position: fixed; inset: 0; pointer-events: none; opacity: 0.03; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E"); }
   @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 </style>
@@ -35,6 +33,5 @@
   <div class="grain"></div>
   <img class="logo" src="/Zelva_SVG_White_01.svg" alt="Zelva">
   <div class="soon">Coming soon</div>
-  <a class="mail" href="mailto:hello@zelva.tv">hello@zelva.tv</a>
 </body>
 </html>
